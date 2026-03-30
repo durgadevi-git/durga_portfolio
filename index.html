@@ -394,7 +394,7 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:996;o
   margin-bottom:1rem;
   overflow:visible;perspective:1000px;
 }
-.name-row{display:flex;align-items:baseline;flex-wrap:nowrap;line-height:.9}
+.name-row{display:flex;align-items:baseline;flex-wrap:wrap;line-height:.9}
 .name-row.single-row{overflow:visible}
 .name-row.r2{margin-top:.05em}
 
@@ -929,6 +929,28 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:996;o
   .section{padding:2.5rem .9rem 2rem}
   .mob-nav{padding:.75rem 1rem}
   .hero-greeting{display:none}
+}
+
+/* ════ GLOBAL MOBILE OVERFLOW FIX ════ */
+@media(max-width:900px){
+  html,body{overflow-x:hidden!important;width:100%!important;max-width:100vw!important}
+  .name-block{overflow:hidden!important;width:100%!important;max-width:100%!important}
+  .name-row{flex-wrap:wrap!important;width:100%!important;max-width:100%!important;overflow:hidden!important}
+  .hero-content{width:100%!important;max-width:100%!important;overflow:hidden!important;padding-right:0!important}
+  .section,.main,.layout{width:100%!important;max-width:100vw!important;overflow-x:hidden!important;box-sizing:border-box!important}
+  .earn-card{grid-column:span 1!important;flex-direction:column!important;gap:1rem!important;width:100%!important;box-sizing:border-box!important}
+  .pc.star{grid-column:span 1!important}
+  .contact-wrap{grid-template-columns:1fr!important}
+  .xp-timeline{overflow:hidden!important}
+  .xp-tags,.ptech,.tags,.chips,.ql-btns,.hero-cta,.s-social-row{flex-wrap:wrap!important}
+  .hero-role-line::after{display:none!important}
+  .seek-box{overflow:hidden!important;box-sizing:border-box!important;width:100%!important}
+  .theme-picker{bottom:.75rem!important;right:.75rem!important}
+  .mbox{width:min(95vw,660px)!important}
+  .page,.body,.header-inner{width:100%!important;max-width:100%!important;box-sizing:border-box!important;overflow-x:hidden!important}
+  .rank-num{font-size:2.6rem!important}
+  .cert-grid{grid-template-columns:1fr!important}
+  .job-header{flex-wrap:wrap!important}
 }
 </style>
 </head>
